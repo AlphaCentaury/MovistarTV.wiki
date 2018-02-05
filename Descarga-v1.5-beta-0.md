@@ -1,14 +1,12 @@
 # Versión 1.5 “Kruger 60” beta 0 del decodificador IPTViewr para movistar+.
-
+![IPTViewr para Movistar+ 1.5 beta 0](../images/v1.5/beta0-main.png)
 ## Archivos disponibles para descarga
 
 * Instaladores:
-  * Español: [IPTViewr_Movistar+_1-5_beta-0_es-es.msi](/bin/releases/v1.5/IPTViewr_Movistar+_1-5_beta-0_es-es.msi)
-  * Inglés: [IPTViewr_Movistar+_1-5_beta-0en-us.msi](/bin/releases/v1.5/IPTViewr_Movistar+_1-5_beta-0_en-us.msi)
+  * Español: [IPTViewr_Movistar+_1-5_beta-0_es-es.msi](../bin/releases/v1.5/IPTViewr_Movistar+_1-5_beta-0_es-es.msi)
+  * Inglés: [IPTViewr_Movistar+_1-5_beta-0en-us.msi](../bin/releases/v1.5/IPTViewr_Movistar+_1-5_beta-0_en-us.msi)
 * Documentación:
   * *No disponible*
-
-![IPTViewr para Movistar+ 1.5 beta 0](/images/v1.5/beta0-main.png)
 
 ## Novedades
 
@@ -22,7 +20,7 @@ Se trata de **trabajo en curso**, por lo que las funciones EPG pueden fallar o n
 * Grabación de un programa concreto, además de programar cualquier grabación del canal.
 * No está disponible la descripción extendida de cada programa ni su imagen preliminar.
 
-![Parrilla de programación](/images/v1.5/beta0-epggrid.png)
+![Parrilla de programación](../images/v1.5/beta0-epggrid.png)
 
 ## Instrucciones de instalación y desinstalación
 ### Usuarios nuevos
