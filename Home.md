@@ -1,4 +1,4 @@
-<img align="center" src="/images/IPTViewr@256.png" alt="IPTViewer" />
+<img align="center" src="https://github.com/AlphaCentaury/MovistarTV/wiki/images/IPTViewr@256.png" alt="IPTViewer" />
 
 # IPTViewr: Decodificador virtual movistar+ (Movistar TV)
 
