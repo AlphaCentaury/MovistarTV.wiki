@@ -3,8 +3,8 @@
 ## Archivos disponibles para descarga
 
 * Instaladores:
-  * Español: [IPTViewr_Movistar+_1-5_beta-0_es-es.msi](bin/releases/v1.5/IPTViewr_Movistar+_1-5_beta-0_es-es.msi)
-  * Inglés: [IPTViewr_Movistar+_1-5_beta-0en-us.msi](bin/releases/v1.5/IPTViewr_Movistar+_1-5_beta-0_en-us.msi)
+  * Español: [IPTViewr_Movistar+_1-5_beta-0_es-es.msi](https://www.alphacentaury.org/data/20180220/IPTViewr_Movistar+_1-5_beta-0_es-es.msi)
+  * Inglés: [IPTViewr_Movistar+_1-5_beta-0en-us.msi](https://www.alphacentaury.org/data/20180220/IPTViewr_Movistar+_1-5_beta-0_en-us.msi)
 * Documentación:
   * *No disponible*
 
