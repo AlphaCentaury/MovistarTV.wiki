@@ -1,12 +1,7 @@
 # Versión 1.5 “Kruger 60” beta 0 del decodificador IPTViewr para movistar+.
-![IPTViewr para Movistar+ 1.5 beta 0](images/v1.5/beta0-main.png)
 ## Archivos disponibles para descarga
 
-* Instaladores:
-  * Español: [IPTViewr_Movistar+_1-5_beta-0_es-es.msi](https://www.alphacentaury.org/data/20180220/IPTViewr_Movistar+_1-5_beta-0_es-es.msi)
-  * Inglés: [IPTViewr_Movistar+_1-5_beta-0en-us.msi](https://www.alphacentaury.org/data/20180220/IPTViewr_Movistar+_1-5_beta-0_en-us.msi)
-* Documentación:
-  * *No disponible*
+[IPTViewr para Movistar+ 1.5 beta 0](https://www.alphacentaury.org/movistartv/2018/iptviewr-v1-5-kruger-60-beta-0/)
 
 ## Novedades
 
