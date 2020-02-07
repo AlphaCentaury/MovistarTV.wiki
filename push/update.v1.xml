@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<update.data xmlns="http://alphacentaury.org/movistar+/Push.v1">
-  <updates>
-
-  </updates>
-  <upgrades>
-
-  </upgrades>
-</update.data>
+<Push.Updates xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://alphacentaury.org/movistar+/Push.v1">
+  <Timestamp>2020-02-07T19:43:10.8738433Z</Timestamp>
+  <Update timestamp="2016-09-08T00:00:00Z">
+    <Id>c7b65119-4c04-4050-babf-2345bf6144df</Id>
+    <Version>1.5.1000.0</Version>
+    <DisplayVersion>1.5 "Kruger 60" Beta 0</DisplayVersion>
+    <ReleasedDate>2016-09-08T00:00:00Z</ReleasedDate>
+    <URL>https://www.alphacentaury.org/movistartv/downloads/2016/iptviewr-v1-5-kruger-60-beta-0/</URL>
+  </Update>
+</Push.Updates>
